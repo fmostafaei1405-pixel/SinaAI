@@ -1,0 +1,6 @@
+{
+  "name": "Sina AI",
+  "description": "An advanced Persian AI chatbot with custom Iranian historical personas, language toggling, and rich themes.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
